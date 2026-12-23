@@ -1,10 +1,10 @@
 # Davide Pellegrino
 
-**Quantitative finance and risk, with code.** M2 Financial Economics student at Université Paris 1 Panthéon-Sorbonne, based in Paris.
+**Financial markets, risk and investments, with code.** M2 Financial Economics student at Université Paris 1 Panthéon-Sorbonne, based in Paris.
 
 I build small, reproducible research projects in Python: market risk models and their backtests, event studies, and credit scoring. Everything below is open, runs end to end, and states its limits.
 
-**Looking for:** a six-month internship in risk, quantitative or data roles in finance, from June 2027, in Paris or elsewhere in Europe.
+**Looking for:** a six-month internship from June 2027, or a graduate role from mid-2027, in markets, investments, wealth management or risk. Paris or elsewhere in Europe.
 
 [![Website](https://img.shields.io/badge/Website-davide--pellegrino.github.io-1238D6?style=flat)](https://davide-pellegrino.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pellegrino--davide-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pellegrino-davide/)
